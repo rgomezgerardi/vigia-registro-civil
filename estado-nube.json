@@ -1,12 +1,12 @@
 {
   "82": {
     "resultado": "sin_cupos",
-    "errores": 6000,
+    "errores": 6001,
     "avisado_ciego": true
   },
   "84": {
     "resultado": "sin_cupos",
-    "errores": 6000,
+    "errores": 6001,
     "avisado_ciego": true
   }
 }
